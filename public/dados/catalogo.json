@@ -57,7 +57,8 @@
         "Clube Produção",
         "Massa Produção"
       ],
-      "destaque": "balcao"
+      "destaque": "balcao",
+      "sede": "holding"
     },
     {
       "id": "clube-comercial",
@@ -88,7 +89,8 @@
         "Clube Produção",
         "Financeiro"
       ],
-      "destaque": "mesa-propostas"
+      "destaque": "mesa-propostas",
+      "sede": "holding"
     },
     {
       "id": "clube-producao",
@@ -120,7 +122,8 @@
         "Clube Estúdio",
         "Massa Produção"
       ],
-      "destaque": "pauta"
+      "destaque": "pauta",
+      "sede": "holding"
     },
     {
       "id": "clube-estudio",
@@ -149,7 +152,8 @@
       "destinos": [
         "Financeiro"
       ],
-      "destaque": "mesa-som"
+      "destaque": "mesa-som",
+      "sede": "holding"
     },
     {
       "id": "massa-estudio",
@@ -178,7 +182,8 @@
       "destinos": [
         "Financeiro"
       ],
-      "destaque": "mesa-som"
+      "destaque": "mesa-som",
+      "sede": "holding"
     },
     {
       "id": "massa-producao",
@@ -210,7 +215,8 @@
         "Massa Estúdio",
         "Clube Produção"
       ],
-      "destaque": "ilha-edicao"
+      "destaque": "ilha-edicao",
+      "sede": "holding"
     },
     {
       "id": "massa-comercial",
@@ -241,7 +247,8 @@
         "Massa Produção",
         "Financeiro"
       ],
-      "destaque": "mesa-propostas"
+      "destaque": "mesa-propostas",
+      "sede": "holding"
     },
     {
       "id": "eng-ti",
@@ -270,7 +277,8 @@
       "destinos": [
         "Laboratório"
       ],
-      "destaque": "servidores"
+      "destaque": "servidores",
+      "sede": "holding"
     },
     {
       "id": "eng-regulatorio",
@@ -298,7 +306,8 @@
       "destinos": [
         "Laboratório"
       ],
-      "destaque": "mapas-cobertura"
+      "destaque": "mapas-cobertura",
+      "sede": "holding"
     },
     {
       "id": "eng-laboratorio",
@@ -326,7 +335,8 @@
       "destinos": [
         "DITEC Produto"
       ],
-      "destaque": "bancada"
+      "destaque": "bancada",
+      "sede": "holding"
     },
     {
       "id": "ditec-produto",
@@ -355,7 +365,8 @@
       "destinos": [
         "DITEC Comercial"
       ],
-      "destaque": "radiocomunicadores"
+      "destaque": "radiocomunicadores",
+      "sede": "holding"
     },
     {
       "id": "ditec-comercial",
@@ -384,7 +395,8 @@
       "destinos": [
         "Financeiro"
       ],
-      "destaque": "mesa-propostas"
+      "destaque": "mesa-propostas",
+      "sede": "holding"
     },
     {
       "id": "corp-performance",
@@ -411,7 +423,8 @@
         "Relatório de fechamento"
       ],
       "destinos": [],
-      "destaque": "painel"
+      "destaque": "painel",
+      "sede": "holding"
     },
     {
       "id": "corp-financeiro",
@@ -441,7 +454,8 @@
       "destinos": [
         "Contabilidade"
       ],
-      "destaque": "conciliacao"
+      "destaque": "conciliacao",
+      "sede": "holding"
     },
     {
       "id": "corp-contabilidade",
@@ -469,7 +483,8 @@
       "destinos": [
         "Performance de resultados"
       ],
-      "destaque": "fiscal"
+      "destaque": "fiscal",
+      "sede": "holding"
     },
     {
       "id": "corp-rh",
@@ -498,7 +513,486 @@
       "destinos": [
         "Performance de resultados"
       ],
-      "destaque": "atendimento"
+      "destaque": "atendimento",
+      "sede": "holding"
+    },
+    {
+      "id": "nev-recepcao",
+      "sede": "nev",
+      "piso": 0,
+      "unidade": "Recepção",
+      "nome": "Recepção",
+      "posicao": 1,
+      "cor": "#4aa3c7",
+      "finalidade": "Porta de entrada da emissora: recebe o ouvinte, registra sugestão, pedido de música e demanda comercial.",
+      "responsavel": "Recepção · Nevasca FM",
+      "sistemas": [
+        "portal-atendimento"
+      ],
+      "agentes": [
+        "holdy-nev"
+      ],
+      "entradas": [
+        "Sugestão de pauta",
+        "Pedido de música",
+        "Demanda comercial"
+      ],
+      "saidas": [
+        "Sugestão classificada",
+        "Encaminhamento ao setor"
+      ],
+      "destinos": [
+        "Nevasca FM · Produção"
+      ],
+      "destaque": "balcao"
+    },
+    {
+      "id": "nev-comercial",
+      "sede": "nev",
+      "piso": 1,
+      "unidade": "Nevasca",
+      "nome": "Comercial",
+      "posicao": 1,
+      "cor": "#4aa3c7",
+      "finalidade": "Vende a grade da Nevasca FM e transforma campanha fechada em briefing para a produção.",
+      "responsavel": "Gerência comercial · Nevasca FM",
+      "sistemas": [
+        "publicist",
+        "crm-scc"
+      ],
+      "agentes": [
+        "assistente-comercial-nev"
+      ],
+      "entradas": [
+        "Oportunidade",
+        "Campanha fechada"
+      ],
+      "saidas": [
+        "Proposta",
+        "Briefing",
+        "Pedido de faturamento"
+      ],
+      "destinos": [
+        "Nevasca FM · Produção",
+        "Holding · Financeiro"
+      ],
+      "destaque": "mesa-propostas"
+    },
+    {
+      "id": "nev-producao",
+      "sede": "nev",
+      "piso": 1,
+      "unidade": "Nevasca",
+      "nome": "Produção",
+      "posicao": 2,
+      "cor": "#4aa3c7",
+      "finalidade": "Recebe sugestões e briefings, decide a pauta do dia e monta o roteiro que vai ao ar e ao digital.",
+      "responsavel": "Coordenação de jornalismo · Nevasca FM",
+      "sistemas": [
+        "pauta-cms",
+        "programas-ia"
+      ],
+      "agentes": [
+        "curador-pautas-nev"
+      ],
+      "entradas": [
+        "Sugestão de pauta",
+        "Briefing",
+        "Apuração"
+      ],
+      "saidas": [
+        "Pauta aprovada",
+        "Roteiro",
+        "Versão digital"
+      ],
+      "destinos": [
+        "Nevasca FM · Estúdio"
+      ],
+      "destaque": "pauta"
+    },
+    {
+      "id": "nev-estudio",
+      "sede": "nev",
+      "piso": 1,
+      "unidade": "Nevasca",
+      "nome": "Estúdio",
+      "posicao": 3,
+      "cor": "#4aa3c7",
+      "finalidade": "Põe o programa no ar conferindo roteiro, blocos comerciais e horários.",
+      "responsavel": "Operação de estúdio · Nevasca FM",
+      "sistemas": [
+        "sysrad",
+        "radio-scc-opec",
+        "monitor-break"
+      ],
+      "agentes": [
+        "assistente-estudio-nev"
+      ],
+      "entradas": [
+        "Roteiro aprovado",
+        "Mapa de mídia"
+      ],
+      "saidas": [
+        "Programa no ar",
+        "Registro de veiculação"
+      ],
+      "destinos": [
+        "Holding · Financeiro"
+      ],
+      "destaque": "mesa-som"
+    },
+    {
+      "id": "nev-engenharia",
+      "sede": "nev",
+      "piso": 2,
+      "unidade": "Nevasca",
+      "nome": "Engenharia e transmissão",
+      "posicao": 1,
+      "cor": "#4aa3c7",
+      "finalidade": "Mantém transmissor, link e estúdio no ar; controla outorga e documentação da emissora.",
+      "responsavel": "Chefia técnica · Nevasca FM",
+      "sistemas": [
+        "central-chamados",
+        "controle-outorgas"
+      ],
+      "agentes": [
+        "triagem-ti-nev"
+      ],
+      "entradas": [
+        "Alerta de transmissão",
+        "Exigência do órgão"
+      ],
+      "saidas": [
+        "Chamado técnico",
+        "Alerta de prazo"
+      ],
+      "destinos": [
+        "Nevasca FM · Laboratório"
+      ],
+      "destaque": "servidores"
+    },
+    {
+      "id": "nev-laboratorio",
+      "sede": "nev",
+      "piso": 2,
+      "unidade": "Nevasca",
+      "nome": "Laboratório técnico",
+      "posicao": 2,
+      "cor": "#4aa3c7",
+      "finalidade": "Bancada de testes de equipamento e histórico de manutenção.",
+      "responsavel": "Chefia técnica · Nevasca FM",
+      "sistemas": [
+        "ordens-servico"
+      ],
+      "agentes": [],
+      "entradas": [
+        "Chamado técnico",
+        "Equipamento em teste"
+      ],
+      "saidas": [
+        "Laudo de bancada"
+      ],
+      "destinos": [],
+      "destaque": "bancada"
+    },
+    {
+      "id": "nev-direcao",
+      "sede": "nev",
+      "piso": 3,
+      "unidade": "Nevasca",
+      "nome": "Direção",
+      "posicao": 1,
+      "cor": "#4aa3c7",
+      "finalidade": "Acompanha resultado da emissora, audiência e o plano do grupo.",
+      "responsavel": "Direção · Nevasca FM",
+      "sistemas": [
+        "bi-resultados",
+        "scc-estrategia",
+        "escala-radio"
+      ],
+      "agentes": [
+        "analista-desempenho-nev"
+      ],
+      "entradas": [
+        "Resultado mensal",
+        "Escala do mês"
+      ],
+      "saidas": [
+        "Painel da emissora",
+        "Relatório de desvio"
+      ],
+      "destinos": [
+        "Holding · Performance de resultados"
+      ],
+      "destaque": "painel"
+    },
+    {
+      "id": "nev-financeiro",
+      "sede": "nev",
+      "piso": 3,
+      "unidade": "Nevasca",
+      "nome": "Financeiro regional",
+      "posicao": 2,
+      "cor": "#4aa3c7",
+      "finalidade": "Confere contrato e veiculação da emissora antes de mandar o faturamento para a holding.",
+      "responsavel": "Financeiro · Nevasca FM",
+      "sistemas": [
+        "protheus",
+        "crm-scc"
+      ],
+      "agentes": [
+        "assistente-financeiro-nev"
+      ],
+      "entradas": [
+        "Pedido de faturamento",
+        "Registro de veiculação"
+      ],
+      "saidas": [
+        "Lançamento conferido"
+      ],
+      "destinos": [
+        "Holding · Contabilidade"
+      ],
+      "destaque": "conciliacao"
+    },
+    {
+      "id": "gra-recepcao",
+      "sede": "gra",
+      "piso": 0,
+      "unidade": "Recepção",
+      "nome": "Recepção",
+      "posicao": 1,
+      "cor": "#9b4dca",
+      "finalidade": "Porta de entrada da emissora: recebe o ouvinte, registra sugestão, pedido de música e demanda comercial.",
+      "responsavel": "Recepção · Gralha FM",
+      "sistemas": [
+        "portal-atendimento"
+      ],
+      "agentes": [
+        "holdy-gra"
+      ],
+      "entradas": [
+        "Sugestão de pauta",
+        "Pedido de música",
+        "Demanda comercial"
+      ],
+      "saidas": [
+        "Sugestão classificada",
+        "Encaminhamento ao setor"
+      ],
+      "destinos": [
+        "Gralha FM · Produção"
+      ],
+      "destaque": "balcao"
+    },
+    {
+      "id": "gra-comercial",
+      "sede": "gra",
+      "piso": 1,
+      "unidade": "Gralha",
+      "nome": "Comercial",
+      "posicao": 1,
+      "cor": "#9b4dca",
+      "finalidade": "Vende a grade da Gralha FM e transforma campanha fechada em briefing para a produção.",
+      "responsavel": "Gerência comercial · Gralha FM",
+      "sistemas": [
+        "publicist",
+        "crm-scc"
+      ],
+      "agentes": [
+        "assistente-comercial-gra"
+      ],
+      "entradas": [
+        "Oportunidade",
+        "Campanha fechada"
+      ],
+      "saidas": [
+        "Proposta",
+        "Briefing",
+        "Pedido de faturamento"
+      ],
+      "destinos": [
+        "Gralha FM · Produção",
+        "Holding · Financeiro"
+      ],
+      "destaque": "mesa-propostas"
+    },
+    {
+      "id": "gra-producao",
+      "sede": "gra",
+      "piso": 1,
+      "unidade": "Gralha",
+      "nome": "Produção",
+      "posicao": 2,
+      "cor": "#9b4dca",
+      "finalidade": "Recebe sugestões e briefings, decide a pauta do dia e monta o roteiro que vai ao ar e ao digital.",
+      "responsavel": "Coordenação de jornalismo · Gralha FM",
+      "sistemas": [
+        "pauta-cms",
+        "programas-ia"
+      ],
+      "agentes": [
+        "curador-pautas-gra"
+      ],
+      "entradas": [
+        "Sugestão de pauta",
+        "Briefing",
+        "Apuração"
+      ],
+      "saidas": [
+        "Pauta aprovada",
+        "Roteiro",
+        "Versão digital"
+      ],
+      "destinos": [
+        "Gralha FM · Estúdio"
+      ],
+      "destaque": "pauta"
+    },
+    {
+      "id": "gra-estudio",
+      "sede": "gra",
+      "piso": 1,
+      "unidade": "Gralha",
+      "nome": "Estúdio",
+      "posicao": 3,
+      "cor": "#9b4dca",
+      "finalidade": "Põe o programa no ar conferindo roteiro, blocos comerciais e horários.",
+      "responsavel": "Operação de estúdio · Gralha FM",
+      "sistemas": [
+        "sysrad",
+        "radio-scc-opec",
+        "monitor-break"
+      ],
+      "agentes": [
+        "assistente-estudio-gra"
+      ],
+      "entradas": [
+        "Roteiro aprovado",
+        "Mapa de mídia"
+      ],
+      "saidas": [
+        "Programa no ar",
+        "Registro de veiculação"
+      ],
+      "destinos": [
+        "Holding · Financeiro"
+      ],
+      "destaque": "mesa-som"
+    },
+    {
+      "id": "gra-engenharia",
+      "sede": "gra",
+      "piso": 2,
+      "unidade": "Gralha",
+      "nome": "Engenharia e transmissão",
+      "posicao": 1,
+      "cor": "#9b4dca",
+      "finalidade": "Mantém transmissor, link e estúdio no ar; controla outorga e documentação da emissora.",
+      "responsavel": "Chefia técnica · Gralha FM",
+      "sistemas": [
+        "central-chamados",
+        "controle-outorgas"
+      ],
+      "agentes": [
+        "triagem-ti-gra"
+      ],
+      "entradas": [
+        "Alerta de transmissão",
+        "Exigência do órgão"
+      ],
+      "saidas": [
+        "Chamado técnico",
+        "Alerta de prazo"
+      ],
+      "destinos": [
+        "Gralha FM · Laboratório"
+      ],
+      "destaque": "servidores"
+    },
+    {
+      "id": "gra-laboratorio",
+      "sede": "gra",
+      "piso": 2,
+      "unidade": "Gralha",
+      "nome": "Laboratório técnico",
+      "posicao": 2,
+      "cor": "#9b4dca",
+      "finalidade": "Bancada de testes de equipamento e histórico de manutenção.",
+      "responsavel": "Chefia técnica · Gralha FM",
+      "sistemas": [
+        "ordens-servico"
+      ],
+      "agentes": [],
+      "entradas": [
+        "Chamado técnico",
+        "Equipamento em teste"
+      ],
+      "saidas": [
+        "Laudo de bancada"
+      ],
+      "destinos": [],
+      "destaque": "bancada"
+    },
+    {
+      "id": "gra-direcao",
+      "sede": "gra",
+      "piso": 3,
+      "unidade": "Gralha",
+      "nome": "Direção",
+      "posicao": 1,
+      "cor": "#9b4dca",
+      "finalidade": "Acompanha resultado da emissora, audiência e o plano do grupo.",
+      "responsavel": "Direção · Gralha FM",
+      "sistemas": [
+        "bi-resultados",
+        "scc-estrategia",
+        "escala-radio"
+      ],
+      "agentes": [
+        "analista-desempenho-gra"
+      ],
+      "entradas": [
+        "Resultado mensal",
+        "Escala do mês"
+      ],
+      "saidas": [
+        "Painel da emissora",
+        "Relatório de desvio"
+      ],
+      "destinos": [
+        "Holding · Performance de resultados"
+      ],
+      "destaque": "painel"
+    },
+    {
+      "id": "gra-financeiro",
+      "sede": "gra",
+      "piso": 3,
+      "unidade": "Gralha",
+      "nome": "Financeiro regional",
+      "posicao": 2,
+      "cor": "#9b4dca",
+      "finalidade": "Confere contrato e veiculação da emissora antes de mandar o faturamento para a holding.",
+      "responsavel": "Financeiro · Gralha FM",
+      "sistemas": [
+        "protheus",
+        "crm-scc"
+      ],
+      "agentes": [
+        "assistente-financeiro-gra"
+      ],
+      "entradas": [
+        "Pedido de faturamento",
+        "Registro de veiculação"
+      ],
+      "saidas": [
+        "Lançamento conferido"
+      ],
+      "destinos": [
+        "Holding · Contabilidade"
+      ],
+      "destaque": "conciliacao"
     }
   ],
   "sistemas": [
@@ -992,6 +1486,228 @@
       "saida": "Orientação e caminho da solicitação",
       "limites": "Não acessa dado de saúde e não altera salário.",
       "aprovacaoHumana": "RH confirma toda orientação registrada."
+    },
+    {
+      "id": "holdy-nev",
+      "nome": "Holdy",
+      "salas": [
+        "nev-recepcao"
+      ],
+      "finalidade": "Recebe o contato do ouvinte, identifica o assunto e sugere um destino na emissora.",
+      "gatilho": "Mensagem no portal ou no balcão",
+      "sistemasConsultados": [
+        "portal-atendimento"
+      ],
+      "saida": "Sugestão classificada com setor de destino",
+      "limites": "Não promete prazo e não trata dado pessoal sensível.",
+      "aprovacaoHumana": "Sempre antes do encaminhamento final."
+    },
+    {
+      "id": "assistente-comercial-nev",
+      "nome": "Assistente comercial",
+      "salas": [
+        "nev-comercial"
+      ],
+      "finalidade": "Organiza propostas e briefings da Nevasca FM.",
+      "gatilho": "Nova oportunidade ou campanha fechada",
+      "sistemasConsultados": [
+        "publicist",
+        "crm-scc"
+      ],
+      "saida": "Resumo da proposta e briefing",
+      "limites": "Não concede desconto acima do teto do programa.",
+      "aprovacaoHumana": "Gerência comercial valida."
+    },
+    {
+      "id": "curador-pautas-nev",
+      "nome": "Curador de pautas",
+      "salas": [
+        "nev-producao"
+      ],
+      "finalidade": "Transforma sugestão em pauta para o rádio e para o digital.",
+      "gatilho": "Sugestão recebida",
+      "sistemasConsultados": [
+        "pauta-cms",
+        "programas-ia"
+      ],
+      "saida": "Pauta proposta com fonte e bloco",
+      "limites": "Não publica sem editor responsável; toda matéria precisa de fonte.",
+      "aprovacaoHumana": "Editor de jornalismo aprova."
+    },
+    {
+      "id": "assistente-estudio-nev",
+      "nome": "Assistente de estúdio",
+      "salas": [
+        "nev-estudio"
+      ],
+      "finalidade": "Confere roteiro e blocos comerciais antes de ir ao ar.",
+      "gatilho": "Roteiro carregado",
+      "sistemasConsultados": [
+        "sysrad",
+        "radio-scc-opec"
+      ],
+      "saida": "Checklist de pendências",
+      "limites": "Não altera a grade nem insere comercial.",
+      "aprovacaoHumana": "Operador confirma cada pendência."
+    },
+    {
+      "id": "triagem-ti-nev",
+      "nome": "Triagem técnica",
+      "salas": [
+        "nev-engenharia"
+      ],
+      "finalidade": "Classifica alerta de transmissão e sugere responsável.",
+      "gatilho": "Alerta de sistema ou de sinal",
+      "sistemasConsultados": [
+        "central-chamados",
+        "controle-outorgas"
+      ],
+      "saida": "Categoria, prioridade e responsável",
+      "limites": "Não mexe no transmissor sem o técnico presente.",
+      "aprovacaoHumana": "Chefia técnica confirma."
+    },
+    {
+      "id": "analista-desempenho-nev",
+      "nome": "Analista de desempenho",
+      "salas": [
+        "nev-direcao"
+      ],
+      "finalidade": "Resume desvio de receita e audiência da emissora.",
+      "gatilho": "Fechamento mensal",
+      "sistemasConsultados": [
+        "bi-resultados",
+        "scc-estrategia"
+      ],
+      "saida": "Resumo de desvio com causa provável",
+      "limites": "Não altera número no ERP.",
+      "aprovacaoHumana": "Direção valida antes da reunião."
+    },
+    {
+      "id": "assistente-financeiro-nev",
+      "nome": "Assistente financeiro",
+      "salas": [
+        "nev-financeiro"
+      ],
+      "finalidade": "Sinaliza pendência de cobrança e conciliação da emissora.",
+      "gatilho": "Pedido de faturamento",
+      "sistemasConsultados": [
+        "protheus",
+        "crm-scc"
+      ],
+      "saida": "Lista de pendências por cliente",
+      "limites": "Não emite nota nem baixa título.",
+      "aprovacaoHumana": "Financeiro confirma cada baixa."
+    },
+    {
+      "id": "holdy-gra",
+      "nome": "Holdy",
+      "salas": [
+        "gra-recepcao"
+      ],
+      "finalidade": "Recebe o contato do ouvinte, identifica o assunto e sugere um destino na emissora.",
+      "gatilho": "Mensagem no portal ou no balcão",
+      "sistemasConsultados": [
+        "portal-atendimento"
+      ],
+      "saida": "Sugestão classificada com setor de destino",
+      "limites": "Não promete prazo e não trata dado pessoal sensível.",
+      "aprovacaoHumana": "Sempre antes do encaminhamento final."
+    },
+    {
+      "id": "assistente-comercial-gra",
+      "nome": "Assistente comercial",
+      "salas": [
+        "gra-comercial"
+      ],
+      "finalidade": "Organiza propostas e briefings da Gralha FM.",
+      "gatilho": "Nova oportunidade ou campanha fechada",
+      "sistemasConsultados": [
+        "publicist",
+        "crm-scc"
+      ],
+      "saida": "Resumo da proposta e briefing",
+      "limites": "Não concede desconto acima do teto do programa.",
+      "aprovacaoHumana": "Gerência comercial valida."
+    },
+    {
+      "id": "curador-pautas-gra",
+      "nome": "Curador de pautas",
+      "salas": [
+        "gra-producao"
+      ],
+      "finalidade": "Transforma sugestão em pauta para o rádio e para o digital.",
+      "gatilho": "Sugestão recebida",
+      "sistemasConsultados": [
+        "pauta-cms",
+        "programas-ia"
+      ],
+      "saida": "Pauta proposta com fonte e bloco",
+      "limites": "Não publica sem editor responsável; toda matéria precisa de fonte.",
+      "aprovacaoHumana": "Editor de jornalismo aprova."
+    },
+    {
+      "id": "assistente-estudio-gra",
+      "nome": "Assistente de estúdio",
+      "salas": [
+        "gra-estudio"
+      ],
+      "finalidade": "Confere roteiro e blocos comerciais antes de ir ao ar.",
+      "gatilho": "Roteiro carregado",
+      "sistemasConsultados": [
+        "sysrad",
+        "radio-scc-opec"
+      ],
+      "saida": "Checklist de pendências",
+      "limites": "Não altera a grade nem insere comercial.",
+      "aprovacaoHumana": "Operador confirma cada pendência."
+    },
+    {
+      "id": "triagem-ti-gra",
+      "nome": "Triagem técnica",
+      "salas": [
+        "gra-engenharia"
+      ],
+      "finalidade": "Classifica alerta de transmissão e sugere responsável.",
+      "gatilho": "Alerta de sistema ou de sinal",
+      "sistemasConsultados": [
+        "central-chamados",
+        "controle-outorgas"
+      ],
+      "saida": "Categoria, prioridade e responsável",
+      "limites": "Não mexe no transmissor sem o técnico presente.",
+      "aprovacaoHumana": "Chefia técnica confirma."
+    },
+    {
+      "id": "analista-desempenho-gra",
+      "nome": "Analista de desempenho",
+      "salas": [
+        "gra-direcao"
+      ],
+      "finalidade": "Resume desvio de receita e audiência da emissora.",
+      "gatilho": "Fechamento mensal",
+      "sistemasConsultados": [
+        "bi-resultados",
+        "scc-estrategia"
+      ],
+      "saida": "Resumo de desvio com causa provável",
+      "limites": "Não altera número no ERP.",
+      "aprovacaoHumana": "Direção valida antes da reunião."
+    },
+    {
+      "id": "assistente-financeiro-gra",
+      "nome": "Assistente financeiro",
+      "salas": [
+        "gra-financeiro"
+      ],
+      "finalidade": "Sinaliza pendência de cobrança e conciliação da emissora.",
+      "gatilho": "Pedido de faturamento",
+      "sistemasConsultados": [
+        "protheus",
+        "crm-scc"
+      ],
+      "saida": "Lista de pendências por cliente",
+      "limites": "Não emite nota nem baixa título.",
+      "aprovacaoHumana": "Financeiro confirma cada baixa."
     }
   ],
   "fluxos": [
@@ -1170,6 +1886,160 @@
       "meio": "Portal de pessoas → BI de resultados",
       "validacao": "RH envia só agregado, nunca dado individual",
       "tipo": "proposta"
+    },
+    {
+      "id": "nev1",
+      "origem": "nev-recepcao",
+      "destino": "nev-producao",
+      "objeto": "Sugestão de pauta",
+      "direcao": "Recepção → Produção Nevasca FM",
+      "frequencia": "Diária",
+      "meio": "Portal de atendimento → Pauta editorial",
+      "validacao": "Editor confirma antes de virar pauta",
+      "tipo": "manual"
+    },
+    {
+      "id": "nev2",
+      "origem": "nev-comercial",
+      "destino": "nev-producao",
+      "objeto": "Briefing",
+      "direcao": "Comercial → Produção Nevasca FM",
+      "frequencia": "Por campanha",
+      "meio": "Publicist → Pauta editorial",
+      "validacao": "Produção aceita o briefing",
+      "tipo": "automatico"
+    },
+    {
+      "id": "nev3",
+      "origem": "nev-producao",
+      "destino": "nev-estudio",
+      "objeto": "Roteiro aprovado",
+      "direcao": "Produção → Estúdio Nevasca FM",
+      "frequencia": "Diária",
+      "meio": "Pauta editorial → Sysrad",
+      "validacao": "Editor aprova; operador confere",
+      "tipo": "automatico"
+    },
+    {
+      "id": "nev4",
+      "origem": "nev-estudio",
+      "destino": "corp-financeiro",
+      "objeto": "Registro de veiculação",
+      "direcao": "Estúdio Nevasca FM → Financeiro da holding",
+      "frequencia": "Mensal",
+      "meio": "Sistema de Rádio → Protheus",
+      "validacao": "Financeiro confere veiculação e contrato",
+      "tipo": "automatico"
+    },
+    {
+      "id": "nev5",
+      "origem": "nev-comercial",
+      "destino": "corp-financeiro",
+      "objeto": "Pedido de faturamento",
+      "direcao": "Comercial Nevasca FM → Financeiro da holding",
+      "frequencia": "Mensal",
+      "meio": "Publicist → Protheus",
+      "validacao": "Financeiro confere antes de faturar",
+      "tipo": "manual"
+    },
+    {
+      "id": "nev6",
+      "origem": "nev-engenharia",
+      "destino": "nev-laboratorio",
+      "objeto": "Chamado técnico",
+      "direcao": "Engenharia → Laboratório Nevasca FM",
+      "frequencia": "Semanal",
+      "meio": "Central de chamados → Ordens de serviço",
+      "validacao": "Chefia técnica aceita o chamado",
+      "tipo": "automatico"
+    },
+    {
+      "id": "nev7",
+      "origem": "nev-financeiro",
+      "destino": "corp-contabilidade",
+      "objeto": "Lançamentos conferidos",
+      "direcao": "Financeiro Nevasca FM → Contabilidade",
+      "frequencia": "Mensal",
+      "meio": "Protheus (mesma base)",
+      "validacao": "Contabilidade revisa no fechamento",
+      "tipo": "automatico"
+    },
+    {
+      "id": "gra1",
+      "origem": "gra-recepcao",
+      "destino": "gra-producao",
+      "objeto": "Sugestão de pauta",
+      "direcao": "Recepção → Produção Gralha FM",
+      "frequencia": "Diária",
+      "meio": "Portal de atendimento → Pauta editorial",
+      "validacao": "Editor confirma antes de virar pauta",
+      "tipo": "manual"
+    },
+    {
+      "id": "gra2",
+      "origem": "gra-comercial",
+      "destino": "gra-producao",
+      "objeto": "Briefing",
+      "direcao": "Comercial → Produção Gralha FM",
+      "frequencia": "Por campanha",
+      "meio": "Publicist → Pauta editorial",
+      "validacao": "Produção aceita o briefing",
+      "tipo": "automatico"
+    },
+    {
+      "id": "gra3",
+      "origem": "gra-producao",
+      "destino": "gra-estudio",
+      "objeto": "Roteiro aprovado",
+      "direcao": "Produção → Estúdio Gralha FM",
+      "frequencia": "Diária",
+      "meio": "Pauta editorial → Sysrad",
+      "validacao": "Editor aprova; operador confere",
+      "tipo": "automatico"
+    },
+    {
+      "id": "gra4",
+      "origem": "gra-estudio",
+      "destino": "corp-financeiro",
+      "objeto": "Registro de veiculação",
+      "direcao": "Estúdio Gralha FM → Financeiro da holding",
+      "frequencia": "Mensal",
+      "meio": "Sistema de Rádio → Protheus",
+      "validacao": "Financeiro confere veiculação e contrato",
+      "tipo": "automatico"
+    },
+    {
+      "id": "gra5",
+      "origem": "gra-comercial",
+      "destino": "corp-financeiro",
+      "objeto": "Pedido de faturamento",
+      "direcao": "Comercial Gralha FM → Financeiro da holding",
+      "frequencia": "Mensal",
+      "meio": "Publicist → Protheus",
+      "validacao": "Financeiro confere antes de faturar",
+      "tipo": "manual"
+    },
+    {
+      "id": "gra6",
+      "origem": "gra-engenharia",
+      "destino": "gra-laboratorio",
+      "objeto": "Chamado técnico",
+      "direcao": "Engenharia → Laboratório Gralha FM",
+      "frequencia": "Semanal",
+      "meio": "Central de chamados → Ordens de serviço",
+      "validacao": "Chefia técnica aceita o chamado",
+      "tipo": "automatico"
+    },
+    {
+      "id": "gra7",
+      "origem": "gra-financeiro",
+      "destino": "corp-contabilidade",
+      "objeto": "Lançamentos conferidos",
+      "direcao": "Financeiro Gralha FM → Contabilidade",
+      "frequencia": "Mensal",
+      "meio": "Protheus (mesma base)",
+      "validacao": "Contabilidade revisa no fechamento",
+      "tipo": "automatico"
     }
   ],
   "tour": [
@@ -1240,6 +2110,178 @@
         "*"
       ],
       "ocultaCampos": []
+    }
+  ],
+  "sedes": [
+    {
+      "id": "holding",
+      "nome": "Holding SCC",
+      "sigla": "SCC",
+      "tipo": "holding",
+      "cor": "#65e4e1",
+      "posicao": [
+        0,
+        -8
+      ],
+      "largura": 30
+    },
+    {
+      "id": "nev",
+      "nome": "Nevasca FM",
+      "sigla": "Nevasca",
+      "tipo": "radio",
+      "cor": "#4aa3c7",
+      "posicao": [
+        -46,
+        -8
+      ],
+      "largura": 24
+    },
+    {
+      "id": "gra",
+      "nome": "Gralha FM",
+      "sigla": "Gralha",
+      "tipo": "radio",
+      "cor": "#9b4dca",
+      "posicao": [
+        46,
+        -8
+      ],
+      "largura": 24
+    }
+  ],
+  "paineis": [
+    {
+      "id": "led-clube",
+      "nome": "Painel Clube",
+      "posicao": [
+        -54,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#086adc",
+      "titulo": "CLUBE",
+      "linhas": [
+        "Programação ao vivo",
+        "Jornalismo e esporte",
+        "Ouvinte no comando"
+      ],
+      "rodape": "conteúdo de exemplo"
+    },
+    {
+      "id": "led-massa",
+      "nome": "Painel Massa",
+      "posicao": [
+        -36,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#ff680e",
+      "titulo": "MASSA",
+      "linhas": [
+        "Só música boa",
+        "Promoção da semana",
+        "Estúdio aberto"
+      ],
+      "rodape": "conteúdo de exemplo"
+    },
+    {
+      "id": "led-nevasca",
+      "nome": "Painel Nevasca",
+      "posicao": [
+        -18,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#4aa3c7",
+      "titulo": "NEVASCA",
+      "linhas": [
+        "A rádio da serra",
+        "Programa do amanhecer",
+        "Pedido de música"
+      ],
+      "rodape": "conteúdo de exemplo"
+    },
+    {
+      "id": "led-gralha",
+      "nome": "Painel Gralha",
+      "posicao": [
+        0,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#9b4dca",
+      "titulo": "GRALHA",
+      "linhas": [
+        "Música e informação",
+        "Cobertura da região",
+        "Participe pelo WhatsApp"
+      ],
+      "rodape": "conteúdo de exemplo"
+    },
+    {
+      "id": "led-programas",
+      "nome": "Painel Programas em IA",
+      "posicao": [
+        18,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#c24be0",
+      "titulo": "PROGRAMAS IA",
+      "linhas": [
+        "Pauta do dia montada",
+        "8 blocos por edição",
+        "Notícia com fonte"
+      ],
+      "rodape": "conteúdo de exemplo"
+    },
+    {
+      "id": "led-resultado",
+      "nome": "Painel Resultado",
+      "posicao": [
+        36,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#524b9b",
+      "titulo": "RESULTADO",
+      "linhas": [
+        "Receita e margem por empresa",
+        "Reunião mensal",
+        "Meta × realizado"
+      ],
+      "rodape": "só dado autorizado e datado"
+    },
+    {
+      "id": "led-comunidade",
+      "nome": "Painel Comunidade",
+      "posicao": [
+        54,
+        34
+      ],
+      "giro": 0.0,
+      "largura": 9,
+      "altura": 5.2,
+      "cor": "#008984",
+      "titulo": "COMUNIDADE",
+      "linhas": [
+        "Sugestão de pauta · pedido de música",
+        "Demanda comercial · atendimento"
+      ],
+      "rodape": "formulário simulado nesta demonstração"
     }
   ]
 }
